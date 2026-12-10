@@ -1,0 +1,15 @@
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+.venv/
+
+# Database backups
+*.dump
+*.backup
+
+# Logs
+*.log
